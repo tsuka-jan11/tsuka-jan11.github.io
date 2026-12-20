@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tsuka-jan11.github.io/ohimesama-support/sitemap.xml
